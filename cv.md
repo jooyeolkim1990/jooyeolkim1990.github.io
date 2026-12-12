@@ -1,12 +1,12 @@
 # Public Record
 
-This page collects selected public identifiers, accepted conference work, working papers, and public proof-of-work.
+This page collects selected academic credentials, conference contributions, working papers, scholarly service, independent research assessments, and public proof-of-work.
 
 It is not a complete academic CV. It is a compact public record for readers who want to verify the current status of my work.
 
 ---
 
-## Snapshot — November 2026
+## Snapshot — December 2026
 
 Independent researcher based in South Korea. All listed conference works are sole-authored unless otherwise noted.
 
@@ -14,9 +14,13 @@ In my first academic submission season beginning in January 2026, my work has be
 
 The work is primarily theoretical, diagnostic, comparative, and framework-oriented. It develops conceptual and empirical tools for identifying recurring structural patterns across AI governance, platform systems, labour pressure, working time, labour-market entry, digitally mediated political judgment, institutional responsibility, and repair.
 
-As of November 2026, completed presentations include the ILERA Asian Regional Congress in Tokyo, the IIAS Conference in Seoul, and the Midlands Conference in Critical Thought. A paper presentation has also been accepted to the Scientific Track of the ILERA World Congress 2027 in Sydney; participation remains subject to registration and scheduling. Other accepted contributions — AoIR 2026, EASST 2026, EGOV-CeDEM-ePart / IFIP EGOV 2026, BSA Work, Employment & Society 2026, HCII / AI-HCI 2026, and the IPSA Regional Conference in Wrocław 2026 — were not converted because registration, travel, accommodation, proceedings, or participation funding constraints prevented completion. The public record for 4S 2026 still requires a final participation-status update.
+As of 12 December 2026, completed presentations include the ILERA Asian Regional Congress in Tokyo, the IIAS Conference in Seoul, and the Midlands Conference in Critical Thought. One additional MCCT contribution was accepted and circulated after remote delivery was disrupted. Four contributions have been accepted for 2027 (IRSPM, NISPAcee, ISA and ILERA); participation is not yet confirmed. The seven other 2026 acceptances listed below were not presented.
 
-Six working papers are publicly available on SSRN.
+- **7** public SSRN working papers (not peer-reviewed publications).
+- **3** completed conference presentations in 2026.
+- **4** accepted conference contributions for 2027.
+- **11** completed conference peer reviews.
+- **85** documented independent research assessments in 2026, including bounded and ongoing assessments, separate from conference peer review.
 
 For accepted-output cost bottlenecks, support-route checks, and bridge-support transparency, see the [2026 Bridge Support Cost Table](support/bridge-2026-cost-table.html).
 
@@ -24,7 +28,12 @@ For accepted-output cost bottlenecks, support-route checks, and bridge-support t
 
 ## Current position
 
-Independent researcher and analytical writer working on labour-market institutions, AI, governance, platform systems, political communication, household economic security, and institutional responsibility.
+Founder & Independent Researcher, Kim Jooyeol Research (September 2026–present), based in Seoul, Republic of Korea. Independent research since January 2026. Work covers institutional arrangements, public governance, labour-market institutions, and the reliability of evidence used in public decision-making, combining conceptual and comparative analysis, empirical diagnostics, independent scholarly assessment, and research-tool development.
+
+### Education and affiliations
+
+- Korea University, School of Interdisciplinary Studies (2010–2017): BA in French Language and Literature; Bachelor of Public Governance (Public Governance and Leadership).
+- Member, European Association for the Study of Science and Technology (EASST).
 
 Current focus areas include:
 
@@ -49,6 +58,8 @@ Current focus areas include:
 ---
 
 ## Working papers on SSRN
+
+These are publicly available working papers, not peer-reviewed journal publications.
 
 ### Beyond Bounded Rationality: Controlled Irrationality and the Dynamics of Behavioral Control
 
@@ -82,9 +93,15 @@ Working paper. SSRN Abstract ID: 6584858.
 
 ### You Agreed to the Rule. Did You Agree to the Experiment?
 
-**Kim, Jooyeol.** 2026. “You Agreed to the Rule. Did You Agree to the Experiment? ICML 2026 and the Missing Boundary Between Review Duty and Experimental Participation.”  
-Working paper, Version 1.2, July 2026. SSRN Abstract ID: 7174178.  
+**Kim, Jooyeol.** 2026. “You Agreed to the Rule. Did You Agree to the Experiment?”  
+Working paper. SSRN Abstract ID: 7174178.  
 [Public working-paper page](essays/2026-07-24-you-agreed-to-the-rule-did-you-agree-to-the-experiment.html) · [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7174178)
+
+### When Upper Actors Redefine the Relationship: Downward Cost Transfer and Calculative Adaptation across Institutional Domains
+
+**Kim, Jooyeol.** 2026. “When Upper Actors Redefine the Relationship: Downward Cost Transfer and Calculative Adaptation across Institutional Domains.”  
+Working paper. SSRN Abstract ID: 7689262.  
+[SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689262)
 
 ---
 
@@ -116,6 +133,23 @@ Working paper, Version 1.2, July 2026. SSRN Abstract ID: 7174178.
 
 ## Forthcoming / accepted conference work
 
+Acceptance is distinct from attendance, presentation and publication. Participation in the following 2027 events is not yet confirmed.
+
+### IRSPM Conference 2027
+
+**Kim, Jooyeol.** 2027. “Same Label, Different Evidence: Auditing Problem–Solution Claims in Public-Sector Innovation.”  
+**Sole-authored.** Accepted for the International Research Society for Public Management (IRSPM) conference, Trondheim, Norway, 28–30 April 2027. Panel P27; submission #903. Not yet presented or published.
+
+### NISPAcee Annual Conference 2027
+
+**Kim, Jooyeol.** 2027. “When States Need Citizens Less: The Material Foundations of Democratic Accountability.”  
+**Sole-authored.** Accepted for the 35th NISPAcee Annual Conference, Budapest, Hungary, 27–29 May 2027, Main Conference Theme. Not yet presented or published.
+
+### ISA World Congress of Sociology 2027
+
+**Kim, Jooyeol.** 2027. “Who Counts As Earning Enough? Benchmark Matching and the Measurement of Labour-Income Sufficiency.”  
+**Sole-authored.** Accepted for oral presentation at the International Sociological Association (ISA) World Congress of Sociology, Gwangju, Republic of Korea, 4–10 July 2027; submission #190162. Not yet presented or published.
+
 ### ILERA World Congress 2027
 
 **Kim, Jooyeol.** 2027. “The Junior Workforce Paradox: Production Efficiency and Organizational Reproduction in the Age of AI.”  
@@ -124,17 +158,14 @@ Working paper, Version 1.2, July 2026. SSRN Abstract ID: 7174178.
 
 ---
 
-## Past acceptance — participation status pending verification
+## Accepted but not converted
 
 ### 4S 2026 / Society for Social Studies of Science
 
 **Kim, Jooyeol.** 2026. “No Warranty, No Rollback: Critical AI Literacy After Black-Box Automation.”  
-**Sole-authored.** Accepted to the 4S 2026 Conference: TechnoPower • Technoscientific Futures, Toronto, Canada, 7–10 October 2026. Hybrid participation is supported. The acceptance is documented, but this public record has not yet been updated with a verified final participation or conversion outcome.  
+**Sole-authored.** Accepted to the 4S 2026 Conference: TechnoPower • Technoscientific Futures, Toronto, Canada, 7–10 October 2026. Accepted; not presented. Final participation status confirmed by the author in December 2026.  
 [Public record PDF](records/4S_2026_Accepted_Abstract_Record_JooyeolKim.pdf)
 
----
-
-## Accepted but not converted
 
 ### AoIR2026 / Association of Internet Researchers
 
@@ -171,6 +202,61 @@ Working paper, Version 1.2, July 2026. SSRN Abstract ID: 7174178.
 **Kim, Jooyeol.** 2026. “Performed Transparency: Media Visibility, Procedural Accountability, and Democratic Resilience in South Korea.”  
 **Sole-authored.** Paper proposal accepted for oral in-person presentation at the IPSA Regional Conference in Wrocław 2026, Track 2: Information, Media, and Technology, Wrocław, Poland, 14–16 October 2026. Formally withdrawn before registration and programme conversion because participation costs made attendance infeasible. Not registered or presented.  
 [Public record PDF](records/IPSA_2026_Accepted_Paper_Proposal_Record_JooyeolKim.pdf)
+
+---
+
+## Scholarly service
+
+Conference peer review (completed assignments, distinct from independent assessments):
+
+| Venue | Reviews |
+|---|---:|
+| Association of Internet Researchers (AoIR), 2026 | 5 |
+| International Communication Association (ICA), Human–Machine Communication preconference, 2026 | 2 |
+| International Communication Association (ICA), 2027 | 4 |
+| **Total** | **11** |
+
+No journal-commissioned peer-review count is claimed.
+
+---
+
+## Independent research assessments
+
+**85 documented assessments in 2026**, spanning paper-level evaluations and targeted checks of theoretical claims, constructs, measurement, methods, data, code, sources and versions. The count includes ongoing assessments and is not a count of completed full-paper reviews, peer-reviewed publications, commissioned engagements or replications.
+
+### Selected assessment programmes
+
+| Area | Documented assessments |
+|---|---:|
+| Financial and monetary research | 15 |
+| Behavioural and political science | 9 |
+| Gratitude research genealogy | 13 |
+| Media visibility and communication theory | 17 |
+| State capacity and governance literature | 11 |
+| Social welfare and measurement methodology | 5 |
+
+These six groups account for 70 of the 85 assessments; the remainder include individual and other thematic assessments.
+
+### Representative works assessed
+
+The following references identify **works by other authors assessed independently**, not my publications, commissioned reviews or published critique reports. Links lead to the original research. The assessment focus describes the scope of the evaluation, not a finding of error or misconduct.
+
+| Assessed work | Assessment focus |
+|---|---|
+| Adrian & Shin (2014), [*Procyclical Leverage and Value-at-Risk*](https://www.nber.org/papers/w18943), The Review of Financial Studies | Theoretical predictions and empirical specification |
+| Robertson et al. (2023), [*Negativity Drives Online News Consumption*](https://doi.org/10.1038/s41562-023-01538-4), Nature Human Behaviour | Outcome measurement and inferential scope |
+| Emmons & McCullough (2003), [*Counting Blessings Versus Burdens*](https://pubmed.ncbi.nlm.nih.gov/12585811/), Journal of Personality and Social Psychology | Intervention design and inference |
+| Fernández-i-Marín et al. (2024), *Bureaucratic Quality and the Gap between Implementation Burden and Administrative Capacities*, American Political Science Review | Measurement of administrative burden and capacity |
+| Acemoglu, Ticchi & Vindigni (2011), *Emergence and Persistence of Inefficient States*, Journal of the European Economic Association | Model assumptions and state-capacity mechanisms |
+| Westley & MacLean (1957), [*A Conceptual Model for Communications Research*](https://doi.org/10.1177/107769905703400103), Journalism Quarterly | Conceptual overlap and originality assessment |
+
+### Public evidence and selected examples
+
+- [Open-mindedness: independent code and analysis audit](due-diligence/cases/open-mindedness.html) — Pärnamets et al.; reliability-correction implementation and the consequences of repair.
+- [Beauty and Professional Success: public discussion](https://www.linkedin.com/feed/update/urn:li:activity:7535590633781202944/) — independent assessment of the scope of the reported labour-market findings and the author's public clarification.
+- [Selected Work](selected-work.md) — includes public data-quality and empirical research, including the Korea Health Panel release-integrity audit.
+
+The representative works and public examples are included in the 85, not additional to them. Unpublished assessment records and source materials are not released here. A fuller academic CV is available on request.
 
 ---
 
