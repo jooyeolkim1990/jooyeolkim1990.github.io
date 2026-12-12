@@ -1,0 +1,39 @@
+/* Public Record only; uses the site's navy, copper and warm paper palette. */
+.record-overview { margin: 1.8rem 0 1.5rem; }
+.record-kicker { color: #626a73; font-size: .75rem; font-weight: 750; letter-spacing: .09em; }
+.record-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.record-metrics a { display: flex; flex-direction: column; gap: 5px; padding: 16px; border: 1px solid #d9d0c3; border-radius: 14px; background: #fffaf3; color: #101b2a; text-decoration: none; }
+.record-metrics a:hover, .record-metrics a:focus-visible { border-color: #8a5b2e; background: #fffdf8; }
+.record-metrics strong { font: 700 2.4rem/1 Georgia,serif; font-variant-numeric: tabular-nums; }
+.record-metrics span { font-weight: 700; line-height: 1.3; }
+.record-metrics small { margin-top: auto; color: #626a73; font-size: .78rem; }
+.record-note { color: #626a73; font-size: .87rem; margin: 14px 0; }
+.record-controls:not([hidden]) { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+.record-controls button { font: inherit; font-size: .82rem; padding: 6px 12px; color: #29445f; border: 1px solid #d9d0c3; border-radius: 8px; background: #fffaf3; cursor: pointer; }
+.record-controls button:hover { border-color: #8a5b2e; }
+.record-section { margin: 0 0 10px; scroll-margin-top: 24px; }
+.record-section:target { border-color: #8a5b2e; }
+.record-body { padding: 16px 20px 20px; overflow-wrap: anywhere; }
+.record-body h3:first-child { margin-top: .5rem; }
+.record-body table { display: block; overflow-x: auto; }
+.record-body .record-back { display: inline-block; margin-top: 12px; font-size: .85rem; }
+.record-body [id] { scroll-margin-top: 24px; }
+.record-chart { margin: 18px 0; padding: 16px; border: 1px solid #d9d0c3; border-radius: 12px; background: #fffdf8; }
+.record-chart figcaption { font-weight: 700; margin-bottom: 12px; }
+.record-chart ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.record-chart li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 4px 8px; font-size: .85rem; line-height: 1.4; }
+.record-chart strong { font-variant-numeric: tabular-nums; }
+.record-bar { grid-column: 1/-1; height: 8px; background: #e9e1d5; border-radius: 3px; overflow: hidden; }
+.record-bar span { display: block; height: 100%; background: #29445f; border-radius: 3px; }
+@media (max-width: 600px) {
+  .record-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .record-metrics a { padding: 12px; }
+  .record-metrics strong { font-size: 2rem; }
+  .record-metrics span { font-size: .85rem; }
+  .record-body { padding: 12px 14px 16px; }
+}
+@media print {
+  .record-controls, .record-back, .record-metrics small { display: none !important; }
+  .record-section { break-inside: auto; border: none; }
+  .record-section summary::after { display: none; }
+}

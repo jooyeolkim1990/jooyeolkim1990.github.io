@@ -1,13 +1,32 @@
+---
+title: Public Record
+---
+
 # Public Record
 
 This page collects selected academic credentials, conference contributions, working papers, scholarly service, independent research assessments, and public proof-of-work.
 
 It is not a complete academic CV. It is a compact public record for readers who want to verify the current status of my work.
 
----
+<link rel="stylesheet" href="{{ '/assets/css/public-record.css' | relative_url }}">
 
-## Snapshot — December 2026
+<div class="record-overview" id="record-overview">
+  <p class="record-kicker">ACADEMIC RECORD · 12 DECEMBER 2026</p>
+  <nav class="record-metrics" aria-label="Academic record shortcuts">
+    <a href="#working-papers-on-ssrn"><strong>7</strong><span>Working papers</span><small>View record →</small></a>
+    <a href="#presented--completed-conference-work"><strong>3</strong><span>Completed presentations</span><small>View record →</small></a>
+    <a href="#forthcoming--accepted-conference-work"><strong>4</strong><span>2027 acceptances</span><small>View record →</small></a>
+    <a href="#scholarly-service"><strong>11</strong><span>Conference peer reviews</span><small>View record →</small></a>
+    <a href="#independent-research-assessments"><strong>85</strong><span>Independent assessments</span><small>View record →</small></a>
+    <a href="#representative-works-assessed"><strong>6</strong><span>Representative works assessed</span><small>View record →</small></a>
+  </nav>
+  <p class="record-note">Working papers are not peer-reviewed publications; accepted contributions are not completed presentations. Representative works are included within the 85 assessments.</p>
+  <div class="record-controls" hidden><button type="button" data-record-action="expand">Expand all</button><button type="button" data-record-action="collapse">Collapse all</button></div>
+</div>
 
+<details class="record-section current-work-item" id="snapshot" markdown="1">
+<summary><span class="current-work-title">Snapshot — December 2026</span><span class="current-work-hook">Background and research trajectory</span></summary>
+<div class="record-body" markdown="1">
 Independent researcher based in South Korea. All listed conference works are sole-authored unless otherwise noted.
 
 In my first academic submission season beginning in January 2026, my work has been accepted across multiple international venues in STS, platform governance, internet research, labour studies, digital governance, industrial relations, political science, media accountability, critical theory, and public administration / collaborative governance.
@@ -24,10 +43,14 @@ As of 12 December 2026, completed presentations include the ILERA Asian Regional
 
 For accepted-output cost bottlenecks, support-route checks, and bridge-support transparency, see the [2026 Bridge Support Cost Table](support/bridge-2026-cost-table.html).
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Current position
+</div>
+</details>
 
+<details class="record-section current-work-item" id="current-position" markdown="1">
+<summary><span class="current-work-title">Current position</span><span class="current-work-hook">Education, affiliations and research interests</span></summary>
+<div class="record-body" markdown="1">
 Founder & Independent Researcher, Kim Jooyeol Research (September 2026–present), based in Seoul, Republic of Korea. Independent research since January 2026. Work covers institutional arrangements, public governance, labour-market institutions, and the reliability of evidence used in public decision-making, combining conceptual and comparative analysis, empirical diagnostics, independent scholarly assessment, and research-tool development.
 
 ### Education and affiliations
@@ -47,18 +70,26 @@ Current focus areas include:
 - performance attribution, burden transfer, and institutional bottlenecks
 - framework-based diagnostic and comparative research
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Public identifiers
+</div>
+</details>
 
+<details class="record-section current-work-item" id="public-identifiers" markdown="1">
+<summary><span class="current-work-title">Public identifiers</span><span class="current-work-hook">ORCID, GitHub and LinkedIn</span></summary>
+<div class="record-body" markdown="1">
 - **ORCID:** 0009-0008-2714-705X
 - **GitHub:** <https://github.com/jooyeolkim1990>
 - **LinkedIn:** <https://www.linkedin.com/in/jooyeolkim1990>
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Working papers on SSRN
+</div>
+</details>
 
+<details class="record-section current-work-item" id="working-papers-on-ssrn" markdown="1">
+<summary><span class="current-work-title">Working papers on SSRN</span><span class="current-work-hook">7 public working papers</span></summary>
+<div class="record-body" markdown="1">
 These are publicly available working papers, not peer-reviewed journal publications.
 
 ### Beyond Bounded Rationality: Controlled Irrationality and the Dynamics of Behavioral Control
@@ -103,10 +134,14 @@ Working paper. SSRN Abstract ID: 7174178.
 Working paper. SSRN Abstract ID: 7689262.  
 [SSRN record](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7689262)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Presented / completed conference work
+</div>
+</details>
 
+<details class="record-section current-work-item" id="presented--completed-conference-work" markdown="1">
+<summary><span class="current-work-title">Presented / completed conference work</span><span class="current-work-hook">3 completed presentations; 1 additional circulated contribution</span></summary>
+<div class="record-body" markdown="1">
 ### IIAS Conference 2026
 
 **Kim, Jooyeol.** 2026. “From Training to First Credibility: Public Governance of Reciprocal Labour-Market Legibility.”  
@@ -129,10 +164,14 @@ Working paper. SSRN Abstract ID: 7689262.
 
 [Public participation record PDF](records/MCCT_2026_Participation_Record_JooyeolKim.pdf)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Forthcoming / accepted conference work
+</div>
+</details>
 
+<details class="record-section current-work-item" id="forthcoming--accepted-conference-work" markdown="1">
+<summary><span class="current-work-title">Forthcoming / accepted conference work</span><span class="current-work-hook">4 accepted contributions · 2027</span></summary>
+<div class="record-body" markdown="1">
 Acceptance is distinct from attendance, presentation and publication. Participation in the following 2027 events is not yet confirmed.
 
 ### IRSPM Conference 2027
@@ -156,10 +195,14 @@ Acceptance is distinct from attendance, presentation and publication. Participat
 **Sole-authored.** Accepted as a Paper Presentation (Scientific Track), Track 4: Decent and Productive Work in the Digital Age, at the 21st ILERA World Congress, Sydney, Australia, 31 August–3 September 2027. Paper #518; acceptance notified on 23 November 2026. Final programme inclusion is conditional on presenter registration and payment by 8 February 2027 (11:59 PM AEST). Presentation day and timeslot have not yet been assigned. Not yet presented or published.  
 [ILERA 2027 Congress website](https://www.ilera2027.com/)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Accepted but not converted
+</div>
+</details>
 
+<details class="record-section current-work-item" id="accepted-but-not-converted" markdown="1">
+<summary><span class="current-work-title">Accepted but not converted</span><span class="current-work-hook">7 historical acceptances · 2026</span></summary>
+<div class="record-body" markdown="1">
 ### 4S 2026 / Society for Social Studies of Science
 
 **Kim, Jooyeol.** 2026. “No Warranty, No Rollback: Critical AI Literacy After Black-Box Automation.”  
@@ -203,10 +246,14 @@ Acceptance is distinct from attendance, presentation and publication. Participat
 **Sole-authored.** Paper proposal accepted for oral in-person presentation at the IPSA Regional Conference in Wrocław 2026, Track 2: Information, Media, and Technology, Wrocław, Poland, 14–16 October 2026. Formally withdrawn before registration and programme conversion because participation costs made attendance infeasible. Not registered or presented.  
 [Public record PDF](records/IPSA_2026_Accepted_Paper_Proposal_Record_JooyeolKim.pdf)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Scholarly service
+</div>
+</details>
 
+<details class="record-section current-work-item" id="scholarly-service" markdown="1">
+<summary><span class="current-work-title">Scholarly service</span><span class="current-work-hook">11 completed conference peer reviews</span></summary>
+<div class="record-body" markdown="1">
 Conference peer review (completed assignments, distinct from independent assessments):
 
 | Venue | Reviews |
@@ -218,13 +265,31 @@ Conference peer review (completed assignments, distinct from independent assessm
 
 No journal-commissioned peer-review count is claimed.
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Independent research assessments
+</div>
+</details>
 
+<details class="record-section current-work-item" id="independent-research-assessments" markdown="1">
+<summary><span class="current-work-title">Independent research assessments</span><span class="current-work-hook">85 documented assessments</span></summary>
+<div class="record-body" markdown="1">
 **85 documented assessments in 2026**, spanning paper-level evaluations and targeted checks of theoretical claims, constructs, measurement, methods, data, code, sources and versions. The count includes ongoing assessments and is not a count of completed full-paper reviews, peer-reviewed publications, commissioned engagements or replications.
 
 ### Selected assessment programmes
+
+<figure class="record-chart" aria-label="Assessment distribution: 85 total">
+  <figcaption>Assessment distribution · 2026</figcaption>
+  <ul>
+    <li><span>Financial and monetary research</span><strong>15</strong><span class="record-bar" aria-hidden="true"><span style="width:88.23529411764706%"></span></span></li>
+    <li><span>Behavioural and political science</span><strong>9</strong><span class="record-bar" aria-hidden="true"><span style="width:52.94117647058824%"></span></span></li>
+    <li><span>Gratitude research genealogy</span><strong>13</strong><span class="record-bar" aria-hidden="true"><span style="width:76.47058823529412%"></span></span></li>
+    <li><span>Media visibility and communication theory</span><strong>17</strong><span class="record-bar" aria-hidden="true"><span style="width:100%"></span></span></li>
+    <li><span>State capacity and governance literature</span><strong>11</strong><span class="record-bar" aria-hidden="true"><span style="width:64.70588235294117%"></span></span></li>
+    <li><span>Social welfare and measurement methodology</span><strong>5</strong><span class="record-bar" aria-hidden="true"><span style="width:29.411764705882355%"></span></span></li>
+    <li><span>Other assessments</span><strong>15</strong><span class="record-bar" aria-hidden="true"><span style="width:88.23529411764706%"></span></span></li>
+  </ul>
+</figure>
+
 
 | Area | Documented assessments |
 |---|---:|
@@ -258,18 +323,26 @@ The following references identify **works by other authors assessed independentl
 
 The representative works and public examples are included in the 85, not additional to them. Unpublished assessment records and source materials are not released here. A fuller academic CV is available on request.
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Bridge support transparency
+</div>
+</details>
 
+<details class="record-section current-work-item" id="bridge-support-transparency" markdown="1">
+<summary><span class="current-work-title">Bridge support transparency</span><span class="current-work-hook">Funding and participation constraints</span></summary>
+<div class="record-body" markdown="1">
 For accepted-output cost bottlenecks, support-route checks, and bridge-support transparency:
 
 [2026 Bridge Support Cost Table](support/bridge-2026-cost-table.html)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Selected public work
+</div>
+</details>
 
+<details class="record-section current-work-item" id="selected-public-work" markdown="1">
+<summary><span class="current-work-title">Selected public work</span><span class="current-work-hook">Research, tools and analytical archive</span></summary>
+<div class="record-body" markdown="1">
 - [Current Work](current-work/)
 - [Selected Work](selected-work.md)
 - [Work](work.md)
@@ -277,10 +350,14 @@ For accepted-output cost bottlenecks, support-route checks, and bridge-support t
 - [Agentic AI governance tools](tools/agentic-ai/)
 - [Analytical Log Archive](log/)
 
----
+[Back to overview](#record-overview){: .record-back}
 
-## Contact
+</div>
+</details>
 
+<details class="record-section current-work-item" id="contact" markdown="1">
+<summary><span class="current-work-title">Contact</span><span class="current-work-hook">Academic correspondence and collaboration</span></summary>
+<div class="record-body" markdown="1">
 For formal academic or conference correspondence:
 
 **jooyeol@jooyeolkim.com**
@@ -290,3 +367,10 @@ For commissioned briefs, research collaboration, media inquiries, invited conver
 **contact@jooyeolkim.com**
 
 [Return home](index.md)
+
+[Back to overview](#record-overview){: .record-back}
+
+</div>
+</details>
+
+<script src="{{ '/assets/js/public-record.js' | relative_url }}" defer></script>
